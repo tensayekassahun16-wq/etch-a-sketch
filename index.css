@@ -1,0 +1,13 @@
+.container{
+    background-color: red;
+    color: blue;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 15%;
+    border: 2px solid black;
+    width: 600px;
+    height: 600px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+}
