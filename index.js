@@ -1,8 +1,6 @@
 const container = document.querySelector(".container");
-let numberOfSquaresPerSide = 10;
 
 function gridLayout(ns){
-    ns = numberOfSquaresPerSide;
     let sideLength = Math.floor(960/ns);
     for(let i = 0; i<ns; i++){
         for(let j = 0; j<ns; j++){
@@ -10,11 +8,14 @@ function gridLayout(ns){
             square.style.width = sideLength + "px";
             square.style.height = sideLength + "px";
             square.classList.add("blocks");
+            square.addEventListener("mouseenter", ()=>{
+                square.style.backgroundColor = "black";
+            });
             container.appendChild(square);
         }
     }
 }
-gridLayout(numberOfSquaresPerSide);
+gridLayout(10);
 
 const btn = document.querySelector(".btn");
 btn.addEventListener("click", ()=>{
@@ -28,6 +29,5 @@ btn.addEventListener("click", ()=>{
         nosps = 10;
         console.log("negative squares per sides don't exist");
     }
-    numberOfSquaresPerSide = nosps;
-    gridLayout(numberOfSquaresPerSide);
+    gridLayout(nosps);
 });
