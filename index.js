@@ -9,7 +9,10 @@ function gridLayout(ns){
             square.style.height = sideLength + "px";
             square.classList.add("blocks");
             square.addEventListener("mouseenter", ()=>{
-                square.style.backgroundColor = "black";
+                const r = Math.floor(Math.random()*256);
+                const g = Math.floor(Math.random()*256);
+                const b = Math.floor(Math.random()*256);
+                square.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
             });
             container.appendChild(square);
         }
