@@ -21,8 +21,8 @@ const btn = document.querySelector(".btn");
 btn.addEventListener("click", ()=>{
     container.innerHTML = "";
     let nosps = prompt("enter number of squares per side: ");
-    if(nosps>96){
-        nosps = 96;
+    if(nosps>192){
+        nosps = 192;
         console.log("for smooth experience limited to 96");
     }
     if(nosps<=0){
